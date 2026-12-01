@@ -1,0 +1,81 @@
+{
+  "n_inscope": 51,
+  "n_oos": 15,
+  "retrieval": {
+    "fixed/dense": {
+      "doc_hit@1": 0.902,
+      "p50_ms": 3.0,
+      "chunks": 63
+    },
+    "fixed/hybrid": {
+      "doc_hit@1": 0.882,
+      "p50_ms": 3.8,
+      "chunks": 63
+    },
+    "fixed/hybrid_rerank": {
+      "doc_hit@1": 0.961,
+      "p50_ms": 161.3,
+      "chunks": 63
+    },
+    "heading/dense": {
+      "section_hit@1": 0.824,
+      "section_hit@3": 1.0,
+      "mrr@5": 0.895,
+      "doc_hit@1": 0.941,
+      "p50_ms": 3.1,
+      "chunks": 75
+    },
+    "heading/hybrid": {
+      "section_hit@1": 0.824,
+      "section_hit@3": 0.98,
+      "mrr@5": 0.897,
+      "doc_hit@1": 0.961,
+      "p50_ms": 4.0,
+      "chunks": 75
+    },
+    "heading/hybrid_rerank": {
+      "section_hit@1": 0.824,
+      "section_hit@3": 0.98,
+      "mrr@5": 0.894,
+      "doc_hit@1": 0.98,
+      "p50_ms": 109.7,
+      "chunks": 75
+    }
+  },
+  "confidence": {
+    "Xenova/ms-marco-MiniLM-L-6-v2": {
+      "platt_a": 0.4578,
+      "platt_b": 2.8676,
+      "auroc": 0.973,
+      "best_threshold": {
+        "threshold": 0.5357,
+        "f1": 0.867,
+        "precision": 0.867,
+        "recall": 0.867
+      },
+      "band_low<0.3": {
+        "oos_below": "13/15",
+        "answerable_below": "2/51"
+      },
+      "band_high<0.8": {
+        "oos_below": "13/15",
+        "answerable_below": "5/51"
+      },
+      "inscope_conf_min_median": [
+        0.11,
+        0.995
+      ],
+      "oos_conf_max_median": [
+        0.966,
+        0.103
+      ],
+      "retrieval": {
+        "section_hit@1": 0.824,
+        "section_hit@3": 0.98,
+        "mrr@5": 0.894,
+        "doc_hit@1": 0.98,
+        "p50_ms": 109.5
+      }
+    }
+  }
+}

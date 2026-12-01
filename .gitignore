@@ -1,0 +1,16 @@
+# env / secrets
+.env
+.env.local
+# python
+backend/.venv/
+__pycache__/
+.pytest_cache/
+backend/.qdrant/
+# frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+# build output copied into the backend
+backend/static/
+.DS_Store

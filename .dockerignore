@@ -1,0 +1,10 @@
+**/node_modules
+**/.next
+frontend/out
+backend/.venv
+backend/static
+backend/.qdrant
+**/__pycache__
+**/.pytest_cache
+.git
+.env
